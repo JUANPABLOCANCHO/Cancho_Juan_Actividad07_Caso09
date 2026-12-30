@@ -1,0 +1,12 @@
+{
+    "name": "cancho/aforo-caso09",
+    "description": "Actividad 07 - Control de aforo en una feria del libro",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*",
+        "ext-mysqli": "*"
+    },
+    "autoload": {"classmap": ["src/"]}
+}

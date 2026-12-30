@@ -1,0 +1,15 @@
+OK P01
+OK Salidas antes de entradas
+OK Rama completa
+OK P02
+OK P03 negativo
+OK P04 primer pico
+OK Variacion
+OK Limite superado
+OK Limite cero
+OK Sin entradas
+OK Cantidad fraccionaria
+OK Codigo repetido
+OK Hora invalida
+OK Desempate por codigo
+Reglas terminadas
